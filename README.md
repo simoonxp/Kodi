@@ -2,7 +2,7 @@
 
 <img src="public/icon-192.png" alt="Kodi" width="96" height="96">
 
-# Kodi &nbsp;<img src="https://img.shields.io/badge/v2.18.1-2bd27a?style=flat-square" alt="versão v2.18.1" align="top">
+# Kodi &nbsp;<img src="https://img.shields.io/badge/v2.19.0-2bd27a?style=flat-square" alt="versão v2.19.0" align="top">
 
 **Um chat com IA que é só seu.**
 Cada pessoa com a própria chave, o próprio espaço e a conta só se quiser.
@@ -30,7 +30,7 @@ O Kodi é um aplicativo web de conversas com IA, feito para ser usado por mim e 
 
 ## Recursos
 
-- Interface escura inspirada nos apps de chat modernos, com histórico agrupado por data, busca, renomear e apagar
+- Visual no estilo iOS (vidro, cantos arredondados, folhas que sobem no celular, interruptores), com histórico agrupado por data, busca, renomear e apagar
 - Respostas em tempo real, markdown com tabelas e blocos de código com botão de copiar
 - Mostra o raciocínio dos modelos que o expõem
 - Seletor de modelos com logo e nome de cada IA, a um clique no topo da conversa

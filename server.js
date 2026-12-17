@@ -42,6 +42,7 @@ function readJson(req, limit = 1024 * 1024) {
 const STATIC = {
   '/app.js': ['app.js', 'application/javascript; charset=utf-8'],
   '/style.css': ['style.css', 'text/css; charset=utf-8'],
+  '/ios.css': ['ios.css', 'text/css; charset=utf-8'],
   '/sw.js': ['sw.js', 'application/javascript; charset=utf-8'],
   '/supabase-config.js': ['supabase-config.js', 'application/javascript; charset=utf-8'],
   '/icon.svg': ['icon.svg', 'image/svg+xml'],
